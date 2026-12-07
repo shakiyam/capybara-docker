@@ -1,0 +1,38 @@
+---
+- - :permit
+  - MIT
+  - :who:
+    :why:
+    :versions: []
+    :when: 2026-12-04 08:27:34.629590359 Z
+- - :permit
+  - ruby
+  - :who:
+    :why:
+    :versions: []
+    :when: 2026-12-04 08:27:36.874988402 Z
+- - :permit
+  - Simplified BSD
+  - :who:
+    :why:
+    :versions: []
+    :when: 2026-12-04 08:27:39.414793592 Z
+- - :permit
+  - 2-clause BSDL
+  - :who:
+    :why:
+    :versions: []
+    :when: 2026-12-04 08:27:41.835466082 Z
+- - :permit
+  - Apache 2.0
+  - :who:
+    :why:
+    :versions: []
+    :when: 2026-12-07 00:42:28.690696078 Z
+- - :license
+  - capybara-mechanize
+  - MIT
+  - :who:
+    :why: 'Upstream LICENSE is MIT: https://raw.githubusercontent.com/phillbaker/capybara-mechanize/master/LICENSE'
+    :versions: []
+    :when: 2026-12-07 00:42:30.648300437 Z
