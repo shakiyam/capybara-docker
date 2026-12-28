@@ -18,11 +18,6 @@ FROM docker.io/library/ruby:4.1.0-slim-trixie
 RUN apt-get update \
   && apt-get -y upgrade \
   && rm -rf /var/lib/apt/lists/*
-# TODO: Remove json cleanup once base image includes json >= 2.19.9 (CVE-2026-33210, CVE-2026-54696)
-RUN rm -f /usr/local/lib/ruby/gems/*/specifications/default/json-*.gemspec \
-  && ruby_lib=$(ruby -e 'puts RbConfig::CONFIG["rubylibdir"]') \
-  && ruby_arch=$(ruby -e 'puts RbConfig::CONFIG["rubyarchdir"]') \
-  && rm -r "$ruby_lib/json.rb" "$ruby_lib/json" "$ruby_arch/json"
 COPY --from=builder /usr/local/bundle /usr/local/bundle
 WORKDIR /work
 VOLUME /work

@@ -21,7 +21,6 @@ GEM
     domain_name (0.7.20261223)
     http-cookie (1.1.6)
       domain_name (~> 0.5)
-    json (3.3.2)
     logger (1.7.0)
     matrix (0.4.3)
     mechanize (2.8.5)
@@ -83,7 +82,6 @@ PLATFORMS
 
 DEPENDENCIES
   capybara-mechanize (= 1.12.1)
-  json (>= 2.19.9)
   rspec
 
 BUNDLED WITH
