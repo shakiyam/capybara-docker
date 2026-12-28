@@ -1,4 +1,4 @@
-FROM docker.io/library/ruby:4.0.10-slim-trixie AS builder
+FROM docker.io/library/ruby:4.1.0-slim-trixie AS builder
 WORKDIR /root
 COPY Gemfile /root/
 COPY Gemfile.lock /root/
@@ -12,7 +12,7 @@ RUN apt-get update \
   && find /usr/local/bundle/gems/ -regex ".*\.[cho]" -delete \
   && rm -rf /usr/local/bundle/gems/*/spec /usr/local/bundle/gems/*/test
 
-FROM docker.io/library/ruby:4.0.10-slim-trixie
+FROM docker.io/library/ruby:4.1.0-slim-trixie
 # Upgrade Debian packages so security fixes land before the base image is rebuilt with them
 # Only this stage upgrades: native extensions built in the builder link dynamically to these libraries, and Debian stable keeps their ABI compatible with newer versions
 RUN apt-get update \
